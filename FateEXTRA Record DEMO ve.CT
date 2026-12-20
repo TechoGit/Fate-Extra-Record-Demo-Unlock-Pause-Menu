@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"Auto Assemble script"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+assert(Record-Win64-Shipping.exe+1681680,83 B9 48 04 00 00 00 0F 9F C0 C3)
+
+Record-Win64-Shipping.exe+1681687:
+  db B0 00 90
+
+[DISABLE]
+
+Record-Win64-Shipping.exe+1681687:
+  db 0F 9F C0
+
+</AssemblerScript>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>

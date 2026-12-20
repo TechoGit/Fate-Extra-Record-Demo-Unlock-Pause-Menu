@@ -11,4 +11,12 @@ This cheat engine script should work regardless of where you're in the game and 
 
 I only used it to get around this bug and i hope someone else can find it useful too instead of restarting the game
 
+If you want to use the script 
+
+After Installing Cheat Engine Double Click the .CT file 
+Then go to Search Icon in the top left
+Click it and that will open up the process list scroll down until you find "Fate/EXTRA RECORD Demo ver." Make sure it has the icon of the game and not the steam icon!
+
+Open it then you'll see at the bottom Memory view and below that they're tabs for Active and Description and Address, you just want to click the square box around Active then a Red X should appear and boom you can access the main menu now and save 
+
 
